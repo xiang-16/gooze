@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Electron build output
+out/
+dist/
+release/
+
+# Package lock (optional, keep if you want reproducible installs)
+# package-lock.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Electron crash dumps
+*.dmp
+
+# Temp files
+*.tmp
+*.temp

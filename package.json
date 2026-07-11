@@ -1,0 +1,16 @@
+{
+  "name": "gooze",
+  "version": "1.0.0",
+  "description": "A desktop pet goose",
+  "main": "main.js",
+  "scripts": {
+    "start": "npx electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["desktop", "pet", "goose", "electron"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^31.0.0"
+  }
+}
